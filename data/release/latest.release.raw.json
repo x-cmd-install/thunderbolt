@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 281,
       "digest": "sha256:2d6b0f3a3a42627f9bc96a2c52e31395fbb4e0a4dddb8d101d723acdfeffd476",
-      "download_count": 22,
+      "download_count": 23,
       "created_at": "2026-12-23T23:13:20Z",
       "updated_at": "2026-12-23T23:13:21Z",
       "browser_download_url": "https://github.com/thunderbird/thunderbolt/releases/download/v0.1.182/SHA256SUMS"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 22301523,
       "digest": "sha256:68f35749bc27b8becd3b45504d95a0e989b05754bfde98820209c05049cc3653",
-      "download_count": 34,
+      "download_count": 38,
       "created_at": "2026-12-23T23:19:00Z",
       "updated_at": "2026-12-23T23:19:02Z",
       "browser_download_url": "https://github.com/thunderbird/thunderbolt/releases/download/v0.1.182/Thunderbolt-0.1.182-1.x86_64.rpm"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 154253488,
       "digest": "sha256:6a4069529f3c02780821993182de150a883acf3f71fdf589836b065fa084358f",
-      "download_count": 8,
+      "download_count": 12,
       "created_at": "2026-12-23T23:13:20Z",
       "updated_at": "2026-12-23T23:13:26Z",
       "browser_download_url": "https://github.com/thunderbird/thunderbolt/releases/download/v0.1.182/thunderbolt-cli-linux-x64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 22205869,
       "digest": "sha256:2f09d8e20748f6a3b7056f3e8054e51885593170ce2947d924c1ec0e9c7c6ed8",
-      "download_count": 50,
+      "download_count": 56,
       "created_at": "2026-12-23T23:22:58Z",
       "updated_at": "2026-12-23T23:23:00Z",
       "browser_download_url": "https://github.com/thunderbird/thunderbolt/releases/download/v0.1.182/Thunderbolt_0.1.182_aarch64.dmg"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 100817400,
       "digest": "sha256:dcf8b49bed8eb6786b7a99eacb43aeb778da2a452d8cfcbba9110e052e2761a4",
-      "download_count": 66,
+      "download_count": 72,
       "created_at": "2026-12-23T23:19:00Z",
       "updated_at": "2026-12-23T23:19:04Z",
       "browser_download_url": "https://github.com/thunderbird/thunderbolt/releases/download/v0.1.182/Thunderbolt_0.1.182_amd64.AppImage"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 22297330,
       "digest": "sha256:25511b231434a5236e3149e3c45521c251f07c2ef80a529aca2f04cdd1b9874a",
-      "download_count": 1440,
+      "download_count": 1473,
       "created_at": "2026-12-23T23:19:00Z",
       "updated_at": "2026-12-23T23:19:02Z",
       "browser_download_url": "https://github.com/thunderbird/thunderbolt/releases/download/v0.1.182/Thunderbolt_0.1.182_amd64.deb"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 20021907,
       "digest": "sha256:022f8add5d689d1d68a8b613ea019e63f05d58408d014ddbe5b1d60a4240dc44",
-      "download_count": 26,
+      "download_count": 30,
       "created_at": "2026-12-23T23:20:52Z",
       "updated_at": "2026-12-23T23:20:54Z",
       "browser_download_url": "https://github.com/thunderbird/thunderbolt/releases/download/v0.1.182/Thunderbolt_0.1.182_arm64-setup.exe"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 20269452,
       "digest": "sha256:512fb66bb8c7646337031a97d830bfe5d3cb12df1b48ac008ec62173b0d543a2",
-      "download_count": 94,
+      "download_count": 102,
       "created_at": "2026-12-23T23:20:31Z",
       "updated_at": "2026-12-23T23:20:38Z",
       "browser_download_url": "https://github.com/thunderbird/thunderbolt/releases/download/v0.1.182/Thunderbolt_0.1.182_x64-setup.exe"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 22198231,
       "digest": "sha256:b06cf99e756c4c70b1fd0ca677722436811506766cf2f314057e09eaa27a8780",
-      "download_count": 28,
+      "download_count": 32,
       "created_at": "2026-12-23T23:19:18Z",
       "updated_at": "2026-12-23T23:19:21Z",
       "browser_download_url": "https://github.com/thunderbird/thunderbolt/releases/download/v0.1.182/Thunderbolt_0.1.182_x64.dmg"

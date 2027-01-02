@@ -48,12 +48,12 @@ Total: **676,870** lines of code across **4046** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 7 | 107 | 50 | 0 | 11 | 119 |
-| last60d | 2026-11-02 | 31 | 261 | 67 | 1 | 18 | 287 |
-| 90d | 2026-10-03 | 61 | 387 | 75 | 2 | 22 | 431 |
-| last180d | 2026-07-05 | 100 | 567 | 85 | 5 | 23 | 642 |
-| 360d | 2026-01-06 | 100 | 948 | 85 | 48 | 23 | 1118 |
-| last720d | 2025-01-11 | 100 | 1101 | 85 | 136 | 23 | 1742 |
+| 30d | 2026-12-03 | 7 | 102 | 50 | 0 | 11 | 119 |
+| last60d | 2026-11-03 | 30 | 255 | 67 | 1 | 18 | 287 |
+| 90d | 2026-10-04 | 60 | 387 | 75 | 2 | 22 | 431 |
+| last180d | 2026-07-06 | 100 | 566 | 85 | 5 | 23 | 642 |
+| 360d | 2026-01-07 | 100 | 948 | 85 | 48 | 23 | 1118 |
+| last720d | 2025-01-12 | 100 | 1101 | 85 | 136 | 23 | 1742 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for thunderbolt lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T08:07:16Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:36:00Z._
